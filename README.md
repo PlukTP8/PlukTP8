@@ -14,7 +14,7 @@
   <!-- &nbsp;·&nbsp; <a href="https://YOUR-DOMAIN">Portfolio</a> -->
 </p>
 
-I'm a full-stack developer with 1.6+ years of building software. Most of my work sits behind the screen: APIs, business rules, admin back-offices, and the Docker and Nginx setup on AWS that runs them. I build the React / Next.js front end as well, so the API and the screen that calls it get designed together.
+I'm a full-stack developer with 3+ years of building software. Most of my work sits behind the screen: APIs, business rules, admin back-offices, and the Docker and Nginx setup on AWS that runs them. I build the React / Next.js front end as well, so the API and the screen that calls it get designed together.
 
 ## About
 
